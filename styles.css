@@ -135,3 +135,43 @@ body {
   .add-form-button:hover {
     opacity: 0.9;
   }
+
+  @keyframes rotating {
+  from { transform: rotate(0deg); }
+  25% { transform: rotate(30deg); }
+  75% { transform: rotate(-30deg); }
+  to { transform: rotate(0deg); }
+}
+
+.-loading-like {
+  animation: rotating 2s linear infinite;
+}
+
+
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 24px;
+  background: #fff;
+  border-radius: 8px;
+}
+
+.login-input,
+.login-password {
+  padding: 10px;
+  font-size: 16px;
+}
+
+.auth-hint {
+  margin: 20px 0;
+  text-align: center;
+}
+
+.add-form-name[readonly] {
+  background: #eee;
+  cursor: not-allowed;
+}
